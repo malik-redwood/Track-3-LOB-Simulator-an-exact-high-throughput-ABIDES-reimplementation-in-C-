@@ -1,4 +1,4 @@
-# Track 3 Market Simulator ABIDES reimplementation (C++20)
+# Bit-Exact Market Simulator (C++20)
 
 A C++20 re-implementation of an ABIDES-based limit-order-book market simulator that reproduces
 the Python reference **bit for bit**. It matches every random draw, every timestamp and every
@@ -177,9 +177,3 @@ reference traces and scorer:
 The simulation semantics follow the competition's pinned fork of
 [ABIDES](https://github.com/jpmorganchase/abides-jpmc-public) (J.P. Morgan AI Research). This is
 an independent re-implementation and contains no ABIDES source.
-
-## Acknowledgments
-
-- **ABIDES** by J.P. Morgan Chase (BSD-3-Clause). The organizers' pinned fork (commit `f9cbe51`) is the reference this engine reproduces.
-- **Agenthon 2026** organizers, for the Track 3 task, the public units, and the `qfbench2` toolkit.
-- Public scenario data is distributed by the organizers under CC-BY-4.0.
