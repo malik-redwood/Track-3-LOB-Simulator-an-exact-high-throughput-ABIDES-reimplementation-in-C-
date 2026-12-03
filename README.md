@@ -1,4 +1,4 @@
-# Bit-Exact Market Simulator (C++20)
+# Track 3 Market Simulator ABIDES reimplementation (C++20)
 
 A C++20 re-implementation of an ABIDES-based limit-order-book market simulator that reproduces
 the Python reference **bit for bit**. It matches every random draw, every timestamp and every
